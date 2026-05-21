@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects | Aman Kumar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-theme="dark">
+    <div class="bg-blob blob-1"></div>
+
+    <nav>
+        <a href="index.html" class="logo">AK.</a>
+        <div class="nav-links">
+            <a href="index.html#about">About</a>
+            <a href="projects.html" style="color: var(--text-main);">Work</a>
+            <a href="blog.html">Blog</a>
+            <a href="index.html#contact" class="btn btn-primary" style="padding: 0.5rem 1.25rem;">Contact</a>
+        </div>
+    </nav>
+
+    <main class="max-width" style="padding-top: 10rem;">
+        <header style="margin-bottom: 4rem;">
+            <h1 style="font-size: 4rem; margin-bottom: 1rem;">The Archive.</h1>
+            <p style="color: var(--text-muted); font-size: 1.2rem;">A deep dive into my structural and logic-based creations.</p>
+        </header>
+
+        <!-- Filters -->
+        <div style="display: flex; gap: 1rem; margin-bottom: 3rem;">
+            <button class="btn glass-panel filter-btn active" data-filter="all">All</button>
+            <button class="btn glass-panel filter-btn" data-filter="python">Python</button>
+            <button class="btn glass-panel filter-btn" data-filter="frontend">Frontend</button>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 2rem;">
+            <div class="glass-panel project-card reveal" data-category="python" style="padding: 1.5rem;">
+                <div style="background: rgba(255,255,255,0.02); height: 250px; border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="database" size="64" style="opacity: 0.2;"></i>
+                </div>
+                <h3>Crypto Analysis CLI</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin: 1rem 0;">Real-time market analysis tool for decentralized exchanges using Python and Web3 scripts.</p>
+                <div class="tag">Python</div>
+            </div>
+
+            <div class="glass-panel project-card reveal" data-category="frontend" style="padding: 1.5rem;">
+                <div style="background: rgba(255,255,255,0.02); height: 250px; border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="palette" size="64" style="opacity: 0.2;"></i>
+                </div>
+                <h3>Glassmorphism UI Library</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin: 1rem 0;">A collection of reusable CSS components with frosted glass effects and smooth transitions.</p>
+                <div class="tag">Frontend</div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

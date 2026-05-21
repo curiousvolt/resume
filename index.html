@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Kumar | #dev Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Aman Kumar, naturally curious developer specializing in HTML, CSS, JS, and Python.">
+    <meta property="og:title" content="Aman Kumar | #dev Portfolio">
+    <meta property="og:description" content="Explore my projects, blog, and technical journey.">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body data-theme="dark">
+
+    <!-- Background Accents -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">AK.</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#projects">Work</a>
+            <a href="#experience">Experience</a>
+            <a href="blog.html">Blog</a>
+            <a href="#contact" class="btn btn-primary" style="padding: 0.5rem 1.25rem;">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero max-width">
+        <span class="tag">#dev</span>
+        <h1>Aman Kumar</h1>
+        <p>I build digital experiences that are clean, efficient, and <strong>naturally curious</strong>. Specializing in Python, JS, and high-performance frontend architectures.</p>
+        
+        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+            <a href="#projects" class="btn btn-primary">View Projects <i data-lucide="arrow-right"></i></a>
+            <a href="https://github.com/curiousvolt" target="_blank" class="btn glass-panel">GitHub <i data-lucide="github"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal max-width" style="padding: 8rem 0;">
+        <div style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; align-items: center;">
+            <div class="glass-panel" style="aspect-ratio: 1; overflow: hidden; position: relative;">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Aman" alt="Aman Kumar" style="width: 100%; height: 100%; object-fit: cover;">
+                <div style="position: absolute; bottom: 1rem; left: 1rem;" class="tag">IIT Roorkee, EE</div>
+            </div>
+            <div>
+                <h2 style="font-size: 3rem; margin-bottom: 2rem;">Naturally Curious.</h2>
+                <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2rem;">
+                    Hi, I'm Aman. My journey into development started with a simple question of "how things work," leading me to IIT Roorkee where I've been honing my engineering skills. I specialize in building smooth interfaces with <strong>HTML, CSS, and JavaScript</strong>, while tackling complex backend logic with <strong>Python</strong>.
+                </p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="glass-panel" style="padding: 1.5rem;">
+                        <h3 style="margin-bottom: 0.5rem;">Skills</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">HTML5, CSS3, ES6+, Responsive Design</p>
+                    </div>
+                    <div class="glass-panel" style="padding: 1.5rem;">
+                        <h3 style="margin-bottom: 0.5rem;">Technologies</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Python, JavaScript, Git, Vite</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section Snippet -->
+    <section id="projects" class="reveal max-width" style="padding: 4rem 0;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem;">
+            <div>
+                <h2 style="font-size: 2.5rem;">Selected Work</h2>
+                <p style="color: var(--text-muted);">A collection of my recent creative endeavors.</p>
+            </div>
+            <a href="projects.html" class="btn glass-panel">View All <i data-lucide="external-link"></i></a>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+            <!-- Project Card 1 (Placeholder) -->
+            <div class="glass-panel reveal" style="padding: 1.5rem; transition: var(--transition);">
+                <div style="background: rgba(255,255,255,0.05); height: 200px; border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="layout" size="48" style="opacity: 0.3;"></i>
+                </div>
+                <h3>Project Alpha</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin: 1rem 0;">A high-performance stock tracker built with Python and Vanilla JS.</p>
+                <div style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem;">
+                    <span class="tag" style="font-size: 0.7rem;">Python</span>
+                    <span class="tag" style="font-size: 0.7rem;">JS</span>
+                </div>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="#" style="color: var(--text-main); font-weight: 600; text-decoration: none; font-size: 0.9rem;">Live Demo</a>
+                    <a href="https://github.com/curiousvolt" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">GitHub</a>
+                </div>
+            </div>
+            
+            <!-- Project Card 2 (Placeholder) -->
+            <div class="glass-panel reveal" style="padding: 1.5rem;">
+                <div style="background: rgba(255,255,255,0.05); height: 200px; border-radius: 12px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="zap" size="48" style="opacity: 0.3;"></i>
+                </div>
+                <h3>Project Beta</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin: 1rem 0;">A minimalist note-taking app with heavy emphasis on typography.</p>
+                <div style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem;">
+                    <span class="tag" style="font-size: 0.7rem;">CSS</span>
+                    <span class="tag" style="font-size: 0.7rem;">JS</span>
+                </div>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="#" style="color: var(--text-main); font-weight: 600; text-decoration: none; font-size: 0.9rem;">Live Demo</a>
+                    <a href="https://github.com/curiousvolt" style="color: var(--text-muted); text-decoration: none; font-size: 0.9rem;">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="max-width" style="padding: 6rem 0;">
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; gap: 2rem;">
+            <div>
+                <div class="counter" data-target="15" style="font-size: 3rem; font-weight: 800;">0</div>
+                <p style="color: var(--text-muted);">Projects Completed</p>
+            </div>
+            <div>
+                <div class="counter" data-target="250" style="font-size: 3rem; font-weight: 800;">0</div>
+                <p style="color: var(--text-muted);">Github Contributions</p>
+            </div>
+            <div>
+                <div class="counter" data-target="50" style="font-size: 3rem; font-weight: 800;">0</div>
+                <p style="color: var(--text-muted);">Happy Collaborators</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal max-width" style="padding: 8rem 0; text-align: center;">
+        <h2 style="font-size: 4rem; margin-bottom: 2rem;">Ready to build?</h2>
+        <p style="color: var(--text-muted); margin-bottom: 3rem;">Shoot me an email at <strong>itscuriousvolt@gmail.com</strong></p>
+        <a href="mailto:itscuriousvolt@gmail.com" class="btn btn-primary" style="font-size: 1.25rem; padding: 1.5rem 3rem;">Say Hello <i data-lucide="mail"></i></a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="max-width" style="padding: 4rem 0; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center;">
+        <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2026 Aman Kumar. Built with curiosity.</p>
+        <div style="display: flex; gap: 1.5rem;">
+            <a href="https://linkedin.com/in/curiousvolt" target="_blank" style="color: var(--text-muted); transition: var(--transition);"><i data-lucide="linkedin"></i></a>
+            <a href="https://twitter.com/curiousvolt" target="_blank" style="color: var(--text-muted); transition: var(--transition);"><i data-lucide="twitter"></i></a>
+            <a href="https://instagram.com/curiousvolt" target="_blank" style="color: var(--text-muted); transition: var(--transition);"><i data-lucide="instagram"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
